@@ -7,7 +7,7 @@
     "@blocksuite/store": "0.12.0-nightly-202401120404-4219e86",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "vitest": "1.1.3"
+    "vitest": "1.6.1"
   },
   "exports": {
     "./automation": "./src/automation.ts",
